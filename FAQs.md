@@ -6,5 +6,5 @@ This is probably because the dependency on [PySnap](github.com/martinp/pysnap) i
 
 ### There's a great feature I want to add, or bug I want to report
 
-Great, add it to the issue queue and/or submit a pull request!
+Great, add it to the [issue queue](https://github.com/svaj/snapgifs/issues) and/or submit a pull request!
 
